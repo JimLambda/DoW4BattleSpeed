@@ -1,6 +1,6 @@
 Battle Speed 0.2.3 for Dawn of War IV
 
-Pause or adjust battle speed from 1x to 4x in solo campaign missions
+Pause or adjust battle speed from 1x to 16x in solo campaign missions
 and skirmishes against the AI.
 
 INSTALLATION
@@ -21,9 +21,9 @@ Left Arrow            Slow down one step while the panel is open
 Right Arrow           Speed up one step while the panel is open
 Shift + Left/Right    Choose the starting speed for future battles
 
-Speeds are 1x, 2x and 4x. The selected speed stays active when you close
-the panel. Closing it returns the arrow keys to the camera. Select 1x to
-resume normal speed.
+Speeds are 1x, 2x, 4x, 8x and 16x. The selected speed stays active when you
+close the panel. Closing it returns the arrow keys to the camera. Select 1x
+to resume normal speed.
 
 With the panel open, press Left at 1x to pause and Right to resume.
 Num / also works with the panel closed. Tactical pause holds simulation at
@@ -72,9 +72,9 @@ Research shortcut in the active game preset. You can also set
 AllowConflictingShortcuts = true in Controls to share a key with the game.
 Both actions can run when a key is shared.
 
-StartingSpeed and QuickSpeed are in Battle. Both accept 1, 2 and 4. If the
-two values match, QuickSpeed uses 1x as its alternate speed, or 2x when
-StartingSpeed is 1x.
+StartingSpeed and QuickSpeed are in Battle. Both accept 1, 2, 4, 8 and 16.
+If the two values match, QuickSpeed uses 1x as its alternate speed, or 2x
+when StartingSpeed is 1x.
 
 UNINSTALLATION
 
